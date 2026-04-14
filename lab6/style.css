@@ -1,0 +1,33 @@
+.reviews {
+    max-width: 700px;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+}
+
+.review {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-content {
+    flex: 1;
+}
+
+.review-author {
+    font-weight: bold;
+    display: block;
+}
+
+.review-date {
+    font-size: 0.85em;
+    color: gray;
+}
